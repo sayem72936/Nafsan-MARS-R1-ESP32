@@ -4,7 +4,7 @@
 The rover drives on a Mars-coloured ground with rocks. Every frame the suspension solver
 (terrain.solve_pose) puts all 6 wheels on the ground, so the rocker-bogie and the differential
 bar move exactly like the real thing. Steering angles, motor hold-until-steered, mast moves and the
-auto-explore sequence follow the firmware (MakeCode/robot.ts).
+auto-explore sequence follow the firmware (the ESP32 sketch in Firmware/).
 
 Run:  python animate.py            (about 10-15 min on 8 cores; needs ffmpeg on PATH)
       FRAMES=0:50 python animate.py   render only some frames (test)
